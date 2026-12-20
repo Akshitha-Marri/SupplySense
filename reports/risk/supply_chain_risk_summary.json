@@ -1,0 +1,21 @@
+{
+    "project": "SupplySense",
+    "module": "Supply Chain Risk Intelligence",
+    "overall_metrics": {
+        "total_order_items": 180519,
+        "eligible_delivery_items": 172765,
+        "late_delivery_items": 98977,
+        "cancelled_items": 7754,
+        "late_delivery_rate_pct": 57.29,
+        "late_delivery_distinct_orders": 36048,
+        "average_actual_shipping_days": 3.5,
+        "average_scheduled_shipping_days": 2.93,
+        "late_delivery_associated_profit": 2140051.68
+    },
+    "methodology": {
+        "late_delivery_definition": "Delivery Status equals Late delivery",
+        "cancelled_shipments": "Excluded from late-delivery rate denominators",
+        "minimum_group_items": 100,
+        "profit_interpretation": "Profit associated with late-delivery items; not a measured financial loss caused by delays."
+    }
+}

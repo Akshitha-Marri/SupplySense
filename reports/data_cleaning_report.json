@@ -1,0 +1,36 @@
+{
+    "project": "SupplySense",
+    "dataset": "DataCoSupplyChainDataset.csv",
+    "original_rows": 180519,
+    "cleaned_rows": 180519,
+    "original_columns": 53,
+    "cleaned_columns": 41,
+    "rows_removed_missing_critical_values": 0,
+    "duplicate_rows_removed": 0,
+    "columns_excluded": [
+        "Customer City",
+        "Customer Country",
+        "Customer Email",
+        "Customer Fname",
+        "Customer Id",
+        "Customer Lname",
+        "Customer Password",
+        "Customer Segment",
+        "Customer State",
+        "Customer Street",
+        "Customer Zipcode",
+        "Latitude",
+        "Longitude",
+        "Order Customer Id",
+        "Order Zipcode",
+        "Product Description",
+        "Product Image"
+    ],
+    "missing_values_after_cleaning": {},
+    "duplicate_rows_after_cleaning": 0,
+    "privacy_check": {
+        "customer_password_included": false,
+        "customer_email_included": false,
+        "customer_names_included": false
+    }
+}

@@ -1,0 +1,380 @@
+{
+    "dataset_name": "DataCoSupplyChainDataset.csv",
+    "total_rows": 180519,
+    "total_columns": 53,
+    "duplicate_rows": 0,
+    "memory_usage_mb": 128.27,
+    "columns": [
+        {
+            "column_name": "Type",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 4
+        },
+        {
+            "column_name": "Days for shipping (real)",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 7
+        },
+        {
+            "column_name": "Days for shipment (scheduled)",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 4
+        },
+        {
+            "column_name": "Benefit per order",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 21998
+        },
+        {
+            "column_name": "Sales per customer",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2927
+        },
+        {
+            "column_name": "Delivery Status",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 4
+        },
+        {
+            "column_name": "Late_delivery_risk",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2
+        },
+        {
+            "column_name": "Category Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 51
+        },
+        {
+            "column_name": "Category Name",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 50
+        },
+        {
+            "column_name": "Customer City",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 563
+        },
+        {
+            "column_name": "Customer Country",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2
+        },
+        {
+            "column_name": "Customer Email",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 1
+        },
+        {
+            "column_name": "Customer Fname",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 782
+        },
+        {
+            "column_name": "Customer Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 20652
+        },
+        {
+            "column_name": "Customer Lname",
+            "data_type": "str",
+            "missing_values": 8,
+            "missing_percentage": 0.0,
+            "unique_values": 1109
+        },
+        {
+            "column_name": "Customer Password",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 1
+        },
+        {
+            "column_name": "Customer Segment",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 3
+        },
+        {
+            "column_name": "Customer State",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 46
+        },
+        {
+            "column_name": "Customer Street",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 7458
+        },
+        {
+            "column_name": "Customer Zipcode",
+            "data_type": "float64",
+            "missing_values": 3,
+            "missing_percentage": 0.0,
+            "unique_values": 995
+        },
+        {
+            "column_name": "Department Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 11
+        },
+        {
+            "column_name": "Department Name",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 11
+        },
+        {
+            "column_name": "Latitude",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 11250
+        },
+        {
+            "column_name": "Longitude",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 4487
+        },
+        {
+            "column_name": "Market",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 5
+        },
+        {
+            "column_name": "Order City",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 3597
+        },
+        {
+            "column_name": "Order Country",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 164
+        },
+        {
+            "column_name": "Order Customer Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 20652
+        },
+        {
+            "column_name": "order date (DateOrders)",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 65752
+        },
+        {
+            "column_name": "Order Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 65752
+        },
+        {
+            "column_name": "Order Item Cardprod Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 118
+        },
+        {
+            "column_name": "Order Item Discount",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 1017
+        },
+        {
+            "column_name": "Order Item Discount Rate",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 18
+        },
+        {
+            "column_name": "Order Item Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 180519
+        },
+        {
+            "column_name": "Order Item Product Price",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 75
+        },
+        {
+            "column_name": "Order Item Profit Ratio",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 162
+        },
+        {
+            "column_name": "Order Item Quantity",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 5
+        },
+        {
+            "column_name": "Sales",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 193
+        },
+        {
+            "column_name": "Order Item Total",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 2927
+        },
+        {
+            "column_name": "Order Profit Per Order",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 21998
+        },
+        {
+            "column_name": "Order Region",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 23
+        },
+        {
+            "column_name": "Order State",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 1089
+        },
+        {
+            "column_name": "Order Status",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 9
+        },
+        {
+            "column_name": "Order Zipcode",
+            "data_type": "float64",
+            "missing_values": 155679,
+            "missing_percentage": 86.24,
+            "unique_values": 609
+        },
+        {
+            "column_name": "Product Card Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 118
+        },
+        {
+            "column_name": "Product Category Id",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 51
+        },
+        {
+            "column_name": "Product Description",
+            "data_type": "float64",
+            "missing_values": 180519,
+            "missing_percentage": 100.0,
+            "unique_values": 0
+        },
+        {
+            "column_name": "Product Image",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 118
+        },
+        {
+            "column_name": "Product Name",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 118
+        },
+        {
+            "column_name": "Product Price",
+            "data_type": "float64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 75
+        },
+        {
+            "column_name": "Product Status",
+            "data_type": "int64",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 1
+        },
+        {
+            "column_name": "shipping date (DateOrders)",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 63701
+        },
+        {
+            "column_name": "Shipping Mode",
+            "data_type": "str",
+            "missing_values": 0,
+            "missing_percentage": 0.0,
+            "unique_values": 4
+        }
+    ]
+}

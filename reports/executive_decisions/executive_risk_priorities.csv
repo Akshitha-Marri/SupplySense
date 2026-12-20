@@ -1,0 +1,201 @@
+category,entity,total_items,late_items,late_delivery_rate_pct,late_associated_profit,risk_score,risk_level,recommendation
+Shipping Mode,First Class,27814,26513,100.0,616596.73,83.75,High,"Review First Class shipping operations, delivery commitments and carrier performance."
+Country,Estados Unidos,24840,13670,57.63,289596.08,74.58,High,Investigate country-level delivery delays in Estados Unidos and evaluate local logistics performance.
+Country,Francia,13222,7341,58.21,184205.58,74.51,High,Investigate country-level delivery delays in Francia and evaluate local logistics performance.
+Product,Perfect Fitness Perfect Rip Deck,24515,13473,57.39,269442.53,74.23,High,"Review inventory availability, fulfillment and shipping processes for Perfect Fitness Perfect Rip Deck."
+Shipping Mode,Second Class,35216,26987,79.83,564534.48,74.15,High,"Review Second Class shipping operations, delivery commitments and carrier performance."
+Region,Western Europe,27109,15140,58.53,347918.66,74.03,High,"Review transportation routes, distribution capacity and fulfillment operations in Western Europe."
+Country,Alemania,9564,5383,58.8,111188.97,74.03,High,Investigate country-level delivery delays in Alemania and evaluate local logistics performance.
+Country,México,13172,7246,57.49,157830.03,73.66,High,Investigate country-level delivery delays in México and evaluate local logistics performance.
+Region,Central America,28341,15518,57.11,337895.24,73.61,High,"Review transportation routes, distribution capacity and fulfillment operations in Central America."
+Product,Field & Stream Sportsman 16 Gun Fire Safe,17325,9516,57.34,409637.35,73.02,High,"Review inventory availability, fulfillment and shipping processes for Field & Stream Sportsman 16 Gun Fire Safe."
+Product,Nike Men's Dri-FIT Victory Golf Polo,21035,11476,57.05,182776.26,72.7,High,"Review inventory availability, fulfillment and shipping processes for Nike Men's Dri-FIT Victory Golf Polo."
+Product,Nike Men's CJ Elite 2 TD Football Cleat,22246,12121,57.01,166591.35,72.4,High,"Review inventory availability, fulfillment and shipping processes for Nike Men's CJ Elite 2 TD Football Cleat."
+Country,Australia,8497,4613,56.7,95156.16,72.35,High,Investigate country-level delivery delays in Australia and evaluate local logistics performance.
+Country,Brasil,7987,4331,57.14,93999.85,72.2,High,Investigate country-level delivery delays in Brasil and evaluate local logistics performance.
+Product,O'Brien Men's Neoprene Life Vest,19298,10565,57.2,169980.18,72.03,High,"Review inventory availability, fulfillment and shipping processes for O'Brien Men's Neoprene Life Vest."
+Product,Diamondback Women's Serene Classic Comfort Bi,13729,7487,56.91,218471.12,71.65,High,"Review inventory availability, fulfillment and shipping processes for Diamondback Women's Serene Classic Comfort Bi."
+Product,Pelican Sunstream 100 Kayak,15500,8492,57.22,178902.37,71.55,High,"Review inventory availability, fulfillment and shipping processes for Pelican Sunstream 100 Kayak."
+Country,India,4783,2684,58.49,59293.5,71.34,High,Investigate country-level delivery delays in India and evaluate local logistics performance.
+Country,China,5758,3123,56.79,70499.2,71.16,High,Investigate country-level delivery delays in China and evaluate local logistics performance.
+Market,LATAM,51594,28044,56.87,598208.23,71.12,High,Investigate logistics bottlenecks in LATAM and review regional delivery planning.
+Product,Nike Men's Free 5.0+ Running Shoe,12169,6629,56.92,195685.27,71.1,High,"Review inventory availability, fulfillment and shipping processes for Nike Men's Free 5.0+ Running Shoe."
+Country,Reino Unido,7302,3903,55.82,92547.6,70.99,High,Investigate country-level delivery delays in Reino Unido and evaluate local logistics performance.
+Region,South America,14935,8111,57.18,171948.44,70.83,High,"Review transportation routes, distribution capacity and fulfillment operations in South America."
+Country,Italia,4989,2672,56.1,59638.36,70.33,High,Investigate country-level delivery delays in Italia and evaluate local logistics performance.
+Product,Web Camera,592,344,61.21,18385.28,70.27,High,"Review inventory availability, fulfillment and shipping processes for Web Camera."
+Country,España,3868,2154,57.76,50526.69,70.23,High,Investigate country-level delivery delays in España and evaluate local logistics performance.
+Product,Under Armour Girls' Toddler Spine Surge Runni,10617,5865,57.7,75136.09,70.18,High,"Review inventory availability, fulfillment and shipping processes for Under Armour Girls' Toddler Spine Surge Runni."
+Country,Indonesia,4204,2328,57.9,45981.4,70.1,High,Investigate country-level delivery delays in Indonesia and evaluate local logistics performance.
+Country,El Salvador,3726,2091,58.1,46614.28,69.86,Medium,Investigate country-level delivery delays in El Salvador and evaluate local logistics performance.
+Market,Europe,50252,27743,57.69,629709.28,69.61,Medium,Investigate logistics bottlenecks in Europe and review regional delivery planning.
+Country,Nicaragua,3046,1716,59.46,39636.46,68.91,Medium,Investigate country-level delivery delays in Nicaragua and evaluate local logistics performance.
+Country,República Dominicana,3669,2020,57.27,44842.23,68.79,Medium,Investigate country-level delivery delays in República Dominicana and evaluate local logistics performance.
+Country,Turquía,3395,1894,58.04,38356.76,68.16,Medium,Investigate country-level delivery delays in Turquía and evaluate local logistics performance.
+Product,Summer dresses,650,367,58.16,11587.04,68.16,Medium,"Review inventory availability, fulfillment and shipping processes for Summer dresses."
+Product,Children's heaters,652,348,55.95,17710.85,67.6,Medium,"Review inventory availability, fulfillment and shipping processes for Children's heaters."
+Country,Honduras,3629,1919,54.92,49728.66,67.59,Medium,Investigate country-level delivery delays in Honduras and evaluate local logistics performance.
+Product,Porcelain crafts,484,271,59.17,16694.17,67.41,Medium,"Review inventory availability, fulfillment and shipping processes for Porcelain crafts."
+Product,Lawn mower,484,270,57.94,21636.96,67.3,Medium,"Review inventory availability, fulfillment and shipping processes for Lawn mower."
+Region,Oceania,10148,5482,56.32,114524.06,67.27,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Oceania."
+Country,Guatemala,2778,1529,57.5,25479.0,67.0,Medium,Investigate country-level delivery delays in Guatemala and evaluate local logistics performance.
+Region,Northern Europe,9792,5292,56.25,119528.27,66.79,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Northern Europe."
+Country,Filipinas,2103,1162,57.67,21960.7,66.11,Medium,Investigate country-level delivery delays in Filipinas and evaluate local logistics performance.
+Product,Rock music,434,248,59.47,8003.83,65.96,Medium,"Review inventory availability, fulfillment and shipping processes for Rock music."
+Region,Southern Europe,9431,5129,56.8,119950.8,65.6,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Southern Europe."
+Country,Cuba,3534,1798,53.61,29387.72,65.6,Medium,Investigate country-level delivery delays in Cuba and evaluate local logistics performance.
+Country,Países Bajos,1932,1053,57.32,24238.85,65.54,Medium,Investigate country-level delivery delays in Países Bajos and evaluate local logistics performance.
+Product,Adult dog supplies,492,290,61.44,2263.72,65.54,Medium,"Review inventory availability, fulfillment and shipping processes for Adult dog supplies."
+Region,Southeast Asia,9539,5297,57.98,109364.65,65.44,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Southeast Asia."
+Country,Austria,1387,806,60.51,17725.66,65.37,Medium,Investigate country-level delivery delays in Austria and evaluate local logistics performance.
+Country,Nigeria,2309,1225,54.76,25120.44,64.94,Medium,Investigate country-level delivery delays in Nigeria and evaluate local logistics performance.
+Product,Industrial consumer electronics,431,238,58.19,6159.06,64.22,Medium,"Review inventory availability, fulfillment and shipping processes for Industrial consumer electronics."
+Product,First aid kit,362,202,58.38,7574.99,64.06,Medium,"Review inventory availability, fulfillment and shipping processes for First aid kit."
+Shipping Mode,Standard Class,107752,41023,39.77,874633.95,63.86,Medium,"Review Standard Class shipping operations, delivery commitments and carrier performance."
+Product,Smart watch,357,198,58.93,7183.98,63.83,Medium,"Review inventory availability, fulfillment and shipping processes for Smart watch."
+Country,República Democrática del Congo,1010,604,61.82,12695.31,63.76,Medium,Investigate country-level delivery delays in República Democrática del Congo and evaluate local logistics performance.
+Product,Dell Laptop,442,224,52.71,36494.92,63.5,Medium,"Review inventory availability, fulfillment and shipping processes for Dell Laptop."
+Country,Egipto,1189,667,59.29,12549.17,63.13,Medium,Investigate country-level delivery delays in Egipto and evaluate local logistics performance.
+Country,Irán,1460,797,56.44,17506.03,63.03,Medium,Investigate country-level delivery delays in Irán and evaluate local logistics performance.
+Country,Colombia,1771,908,54.02,18680.08,62.72,Medium,Investigate country-level delivery delays in Colombia and evaluate local logistics performance.
+Product,DVDs,483,259,56.43,3041.61,62.54,Medium,"Review inventory availability, fulfillment and shipping processes for DVDs."
+Product,Nike Men's Comfort 2 Slide,328,183,58.28,4407.98,62.47,Medium,"Review inventory availability, fulfillment and shipping processes for Nike Men's Comfort 2 Slide."
+Country,Argentina,1931,999,54.44,17074.29,62.46,Medium,Investigate country-level delivery delays in Argentina and evaluate local logistics performance.
+Country,Nueva Zelanda,1590,836,54.36,17880.7,62.36,Medium,Investigate country-level delivery delays in Nueva Zelanda and evaluate local logistics performance.
+Country,Panamá,1941,984,52.28,18478.39,62.31,Medium,Investigate country-level delivery delays in Panamá and evaluate local logistics performance.
+Country,Venezuela,984,541,58.74,15249.93,62.12,Medium,Investigate country-level delivery delays in Venezuela and evaluate local logistics performance.
+Country,Marruecos,1135,618,56.44,14837.64,61.62,Medium,Investigate country-level delivery delays in Marruecos and evaluate local logistics performance.
+Product,Team Golf St. Louis Cardinals Putter Grip,313,197,66.33,1612.34,61.33,Medium,"Review inventory availability, fulfillment and shipping processes for Team Golf St. Louis Cardinals Putter Grip."
+Country,Tailandia,909,517,59.98,12890.85,61.25,Medium,Investigate country-level delivery delays in Tailandia and evaluate local logistics performance.
+Country,SudAfrica,1099,578,55.21,15432.84,60.94,Medium,Investigate country-level delivery delays in SudAfrica and evaluate local logistics performance.
+Country,Rusia,1014,561,58.07,9780.14,60.83,Medium,Investigate country-level delivery delays in Rusia and evaluate local logistics performance.
+Country,Suecia,929,544,59.78,11145.31,60.76,Medium,Investigate country-level delivery delays in Suecia and evaluate local logistics performance.
+Region,South Asia,7731,4350,58.35,97822.62,60.66,Medium,"Review transportation routes, distribution capacity and fulfillment operations in South Asia."
+Region,Caribbean,8318,4415,55.53,88364.55,60.49,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Caribbean."
+Country,Perú,764,439,60.55,10009.42,60.13,Medium,Investigate country-level delivery delays in Perú and evaluate local logistics performance.
+Product,LIJA Women's Eyelet Sleeveless Golf Polo,309,175,59.32,4308.12,60.11,Medium,"Review inventory availability, fulfillment and shipping processes for LIJA Women's Eyelet Sleeveless Golf Polo."
+Region,West of USA,7993,4313,56.79,86728.9,59.51,Medium,"Review transportation routes, distribution capacity and fulfillment operations in West of USA."
+Country,Chile,738,444,62.71,7765.59,59.45,Medium,Investigate country-level delivery delays in Chile and evaluate local logistics performance.
+Product,adidas Youth Germany Black/Red Away Match Soc,314,162,55.1,3740.84,59.1,Medium,"Review inventory availability, fulfillment and shipping processes for adidas Youth Germany Black/Red Away Match Soc."
+Product,Under Armour Women's Ignite Slide,311,173,58.64,2653.44,58.9,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Women's Ignite Slide."
+Product,Fighting video games,838,455,56.59,1003.82,58.75,Medium,"Review inventory availability, fulfillment and shipping processes for Fighting video games."
+Country,Pakistán,758,438,59.11,9524.48,58.56,Medium,Investigate country-level delivery delays in Pakistán and evaluate local logistics performance.
+Market,Pacific Asia,41260,22712,57.38,476707.19,58.43,Medium,Investigate logistics bottlenecks in Pacific Asia and review regional delivery planning.
+Product,Bridgestone e6 Straight Distance NFL Carolina,308,180,61.02,2192.45,58.31,Medium,"Review inventory availability, fulfillment and shipping processes for Bridgestone e6 Straight Distance NFL Carolina."
+Country,Arabia Saudí,860,496,59.76,6868.61,58.2,Medium,Investigate country-level delivery delays in Arabia Saudí and evaluate local logistics performance.
+Country,Irak,976,488,53.1,11965.47,57.69,Medium,Investigate country-level delivery delays in Irak and evaluate local logistics performance.
+Product,Nike Women's Tempo Shorts,318,176,58.28,1720.32,57.61,Medium,"Review inventory availability, fulfillment and shipping processes for Nike Women's Tempo Shorts."
+Country,Malasia,544,333,62.95,6405.83,57.3,Medium,Investigate country-level delivery delays in Malasia and evaluate local logistics performance.
+Product,Titleist Pro V1x High Numbers Personalized Go,306,170,57.63,3329.69,57.08,Medium,"Review inventory availability, fulfillment and shipping processes for Titleist Pro V1x High Numbers Personalized Go."
+Country,Corea del Sur,583,351,61.58,6849.4,57.05,Medium,Investigate country-level delivery delays in Corea del Sur and evaluate local logistics performance.
+Country,Bélgica,664,371,59.84,7205.43,57.0,Medium,Investigate country-level delivery delays in Bélgica and evaluate local logistics performance.
+Country,Ecuador,294,197,70.61,3612.71,56.95,Medium,Investigate country-level delivery delays in Ecuador and evaluate local logistics performance.
+Country,Rumania,455,263,61.88,8687.27,56.79,Medium,Investigate country-level delivery delays in Rumania and evaluate local logistics performance.
+Region,Eastern Asia,7280,3955,56.72,83087.37,56.64,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Eastern Asia."
+Product,Toys,529,291,57.4,545.81,56.38,Medium,"Review inventory availability, fulfillment and shipping processes for Toys."
+Country,Canada,959,468,51.6,11007.54,55.96,Medium,Investigate country-level delivery delays in Canada and evaluate local logistics performance.
+Country,Irlanda,491,298,63.68,4249.27,55.86,Medium,Investigate country-level delivery delays in Irlanda and evaluate local logistics performance.
+Region,East of USA,6915,3849,58.17,79464.8,55.77,Medium,"Review transportation routes, distribution capacity and fulfillment operations in East of USA."
+Country,Bangladés,466,274,59.96,7439.94,55.56,Medium,Investigate country-level delivery delays in Bangladés and evaluate local logistics performance.
+Product,adidas Men's F10 Messi TRX FG Soccer Cleat,305,158,53.74,4811.97,55.44,Medium,"Review inventory availability, fulfillment and shipping processes for adidas Men's F10 Messi TRX FG Soccer Cleat."
+Country,Vietnam,757,394,54.72,9373.21,55.38,Medium,Investigate country-level delivery delays in Vietnam and evaluate local logistics performance.
+Country,Ucrania,967,527,55.36,5313.01,55.2,Medium,Investigate country-level delivery delays in Ucrania and evaluate local logistics performance.
+Product,Titleist Pro V1 High Numbers Personalized Gol,292,175,62.28,3602.46,55.04,Medium,"Review inventory availability, fulfillment and shipping processes for Titleist Pro V1 High Numbers Personalized Gol."
+Product,Under Armour Hustle Storm Medium Duffle Bag,299,170,59.44,3083.96,55.0,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Hustle Storm Medium Duffle Bag."
+Country,Polonia,641,357,56.31,7143.14,54.46,Medium,Investigate country-level delivery delays in Polonia and evaluate local logistics performance.
+Product,Sports Books,405,229,58.57,541.25,54.1,Medium,"Review inventory availability, fulfillment and shipping processes for Sports Books."
+Product,Bridgestone e6 Straight Distance NFL San Dieg,310,174,58.19,1347.16,53.94,Medium,"Review inventory availability, fulfillment and shipping processes for Bridgestone e6 Straight Distance NFL San Dieg."
+Product,Team Golf Texas Longhorns Putter Grip,299,169,59.93,2062.82,53.63,Medium,"Review inventory availability, fulfillment and shipping processes for Team Golf Texas Longhorns Putter Grip."
+Region,West Asia,6009,3322,57.81,66021.73,53.16,Medium,"Review transportation routes, distribution capacity and fulfillment operations in West Asia."
+Country,Japón,758,392,53.41,6195.05,53.11,Medium,Investigate country-level delivery delays in Japón and evaluate local logistics performance.
+Product,ENO Atlas Hammock Straps,323,188,60.26,287.86,52.89,Medium,"Review inventory availability, fulfillment and shipping processes for ENO Atlas Hammock Straps."
+Region,US Center,5887,3252,57.53,76538.72,52.56,Medium,"Review transportation routes, distribution capacity and fulfillment operations in US Center."
+Product,Nike Men's Deutschland Weltmeister Winners Bl,298,169,59.93,1906.42,52.52,Medium,"Review inventory availability, fulfillment and shipping processes for Nike Men's Deutschland Weltmeister Winners Bl."
+Country,Haití,534,289,55.05,6539.73,52.46,Medium,Investigate country-level delivery delays in Haití and evaluate local logistics performance.
+Country,Singapur,455,243,54.73,7890.41,52.34,Medium,Investigate country-level delivery delays in Singapur and evaluate local logistics performance.
+Country,Tanzania,378,210,58.5,5880.17,52.24,Medium,Investigate country-level delivery delays in Tanzania and evaluate local logistics performance.
+Country,Mozambique,244,156,65.55,5587.06,51.99,Medium,Investigate country-level delivery delays in Mozambique and evaluate local logistics performance.
+Product,TYR Boys' Team Digi Jammer,300,157,54.7,2418.35,51.99,Medium,"Review inventory availability, fulfillment and shipping processes for TYR Boys' Team Digi Jammer."
+Country,Argelia,516,274,56.03,5559.65,51.85,Medium,Investigate country-level delivery delays in Argelia and evaluate local logistics performance.
+Product,Under Armour Women's Micro G Skulpt Running S,287,164,60.29,2833.36,51.8,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Women's Micro G Skulpt Running S."
+Product,Columbia Men's PFG Anchor Tough T-Shirt,304,162,55.48,1635.22,51.55,Medium,"Review inventory availability, fulfillment and shipping processes for Columbia Men's PFG Anchor Tough T-Shirt."
+Product,adidas Men's Germany Black Crest Away Tee,289,176,64.23,1609.19,51.18,Medium,"Review inventory availability, fulfillment and shipping processes for adidas Men's Germany Black Crest Away Tee."
+Region,South of  USA,4045,2256,58.52,46863.66,50.76,Medium,"Review transportation routes, distribution capacity and fulfillment operations in South of  USA."
+Market,USCA,25799,14138,57.41,300603.62,50.45,Medium,Investigate logistics bottlenecks in USCA and review regional delivery planning.
+Product,Team Golf Tennessee Volunteers Putter Grip,300,167,58.8,1341.96,50.28,Medium,"Review inventory availability, fulfillment and shipping processes for Team Golf Tennessee Volunteers Putter Grip."
+Product,Team Golf Pittsburgh Steelers Putter Grip,295,164,56.75,1999.13,50.13,Medium,"Review inventory availability, fulfillment and shipping processes for Team Golf Pittsburgh Steelers Putter Grip."
+Country,Portugal,343,169,53.31,7428.08,50.11,Medium,Investigate country-level delivery delays in Portugal and evaluate local logistics performance.
+Product,Top Flite Women's 2014 XL Hybrid,303,165,55.74,1418.69,50.11,Medium,"Review inventory availability, fulfillment and shipping processes for Top Flite Women's 2014 XL Hybrid."
+Country,Israel,265,156,61.9,3480.07,49.85,Medium,Investigate country-level delivery delays in Israel and evaluate local logistics performance.
+Product,Hirzl Women's Soffft Flex Golf Glove,298,183,63.76,881.24,49.61,Medium,"Review inventory availability, fulfillment and shipping processes for Hirzl Women's Soffft Flex Golf Glove."
+Country,Myanmar (Birmania),409,222,56.49,3428.37,49.57,Medium,Investigate country-level delivery delays in Myanmar (Birmania) and evaluate local logistics performance.
+Country,Noruega,333,178,55.11,5869.5,49.52,Medium,Investigate country-level delivery delays in Noruega and evaluate local logistics performance.
+Product,Hirzl Women's Hybrid Golf Glove,311,165,56.12,486.79,49.47,Medium,"Review inventory availability, fulfillment and shipping processes for Hirzl Women's Hybrid Golf Glove."
+Country,Costa de Marfil,257,156,62.65,3386.27,49.2,Medium,Investigate country-level delivery delays in Costa de Marfil and evaluate local logistics performance.
+Product,Glove It Women's Imperial Golf Glove,307,161,55.14,1099.61,49.06,Medium,"Review inventory availability, fulfillment and shipping processes for Glove It Women's Imperial Golf Glove."
+Product,Glove It Women's Mod Oval 3-Zip Carry All Gol,295,166,58.66,1464.31,48.98,Medium,"Review inventory availability, fulfillment and shipping processes for Glove It Women's Mod Oval 3-Zip Carry All Gol."
+Product,Under Armour Men's Tech II T-Shirt,280,168,62.92,1777.31,48.83,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Men's Tech II T-Shirt."
+Country,Ghana,264,160,62.5,2923.81,48.54,Medium,Investigate country-level delivery delays in Ghana and evaluate local logistics performance.
+Region,Eastern Europe,3920,2182,57.65,42311.55,48.5,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Eastern Europe."
+Product,Nike Dri-FIT Crew Sock 6 Pack,308,155,52.54,1165.8,48.43,Medium,"Review inventory availability, fulfillment and shipping processes for Nike Dri-FIT Crew Sock 6 Pack."
+Product,Under Armour Women's Ignite PIP VI Slide,285,171,62.64,1408.89,48.31,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Women's Ignite PIP VI Slide."
+Product,Titleist Pro V1x Golf Balls,291,151,53.55,2716.46,48.24,Medium,"Review inventory availability, fulfillment and shipping processes for Titleist Pro V1x Golf Balls."
+Product,Glove It Imperial Golf Towel,302,165,57.89,876.44,48.14,Medium,"Review inventory availability, fulfillment and shipping processes for Glove It Imperial Golf Towel."
+Product,Team Golf San Francisco Giants Putter Grip,292,162,58.7,1461.35,48.1,Medium,"Review inventory availability, fulfillment and shipping processes for Team Golf San Francisco Giants Putter Grip."
+Country,Suiza,330,176,58.28,2871.04,48.04,Medium,Investigate country-level delivery delays in Suiza and evaluate local logistics performance.
+Country,Somalia,141,90,67.67,3290.36,47.95,Medium,Investigate country-level delivery delays in Somalia and evaluate local logistics performance.
+Country,Bolivia,213,126,60.58,3514.54,47.39,Medium,Investigate country-level delivery delays in Bolivia and evaluate local logistics performance.
+Country,Hungría,179,112,64.0,3262.49,47.15,Medium,Investigate country-level delivery delays in Hungría and evaluate local logistics performance.
+Product,Glove It Urban Brick Golf Towel,300,164,57.75,754.29,47.15,Medium,"Review inventory availability, fulfillment and shipping processes for Glove It Urban Brick Golf Towel."
+Country,Angola,306,183,61.62,-1872.32,46.58,Medium,Investigate country-level delivery delays in Angola and evaluate local logistics performance.
+Country,Kazajistán,274,158,59.85,1919.56,46.48,Medium,Investigate country-level delivery delays in Kazajistán and evaluate local logistics performance.
+Country,Zambia,266,149,57.53,2720.36,45.61,Medium,Investigate country-level delivery delays in Zambia and evaluate local logistics performance.
+Product,Bag Boy Beverage Holder,279,155,57.84,1853.73,45.5,Medium,"Review inventory availability, fulfillment and shipping processes for Bag Boy Beverage Holder."
+Region,North Africa,3232,1762,57.1,38246.28,45.35,Medium,"Review transportation routes, distribution capacity and fulfillment operations in North Africa."
+Country,Zimbabue,190,106,57.3,3687.67,45.21,Medium,Investigate country-level delivery delays in Zimbabue and evaluate local logistics performance.
+Region,West Africa,3696,1953,54.69,37491.89,44.34,Medium,"Review transportation routes, distribution capacity and fulfillment operations in West Africa."
+Product,Clicgear Rovic Cooler Bag,284,164,59.64,1150.74,44.33,Medium,"Review inventory availability, fulfillment and shipping processes for Clicgear Rovic Cooler Bag."
+Country,Afganistán,163,93,60.0,3308.19,44.28,Medium,Investigate country-level delivery delays in Afganistán and evaluate local logistics performance.
+Country,Trinidad y Tobago,138,81,64.29,2314.56,44.15,Medium,Investigate country-level delivery delays in Trinidad y Tobago and evaluate local logistics performance.
+Region,East Africa,1852,1036,58.17,26670.23,43.6,Medium,"Review transportation routes, distribution capacity and fulfillment operations in East Africa."
+Country,Níger,108,69,65.71,2371.9,43.46,Medium,Investigate country-level delivery delays in Níger and evaluate local logistics performance.
+Product,Under Armour Men's Compression EV SL Slide,280,148,56.06,1470.84,43.46,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Men's Compression EV SL Slide."
+Product,Titleist Pro V1x High Numbers Golf Balls,265,147,57.2,1749.01,43.28,Medium,"Review inventory availability, fulfillment and shipping processes for Titleist Pro V1x High Numbers Golf Balls."
+Product,Nike Women's Legend V-Neck T-Shirt,279,160,59.7,1167.85,42.87,Medium,"Review inventory availability, fulfillment and shipping processes for Nike Women's Legend V-Neck T-Shirt."
+Country,Camboya,152,92,63.01,1349.79,42.86,Medium,Investigate country-level delivery delays in Camboya and evaluate local logistics performance.
+Country,República Checa,187,100,55.25,3334.91,42.79,Medium,Investigate country-level delivery delays in República Checa and evaluate local logistics performance.
+Product,adidas Kids' F5 Messi FG Soccer Cleat,262,155,61.75,1251.23,42.74,Medium,"Review inventory availability, fulfillment and shipping processes for adidas Kids' F5 Messi FG Soccer Cleat."
+Country,Camerún,275,121,47.27,3960.9,42.48,Medium,Investigate country-level delivery delays in Camerún and evaluate local logistics performance.
+Region,Central Africa,1677,972,60.15,15439.6,42.39,Medium,"Review transportation routes, distribution capacity and fulfillment operations in Central Africa."
+Product,Under Armour Kids' Mercenary Slide,251,135,56.72,1788.7,42.37,Medium,"Review inventory availability, fulfillment and shipping processes for Under Armour Kids' Mercenary Slide."
+Market,Africa,11614,6340,56.84,134823.36,42.1,Medium,Investigate logistics bottlenecks in Africa and review regional delivery planning.
+Country,Sudán,251,126,52.72,3107.44,42.05,Medium,Investigate country-level delivery delays in Sudán and evaluate local logistics performance.
+Product,Team Golf New England Patriots Putter Grip,281,155,57.62,974.9,41.79,Medium,"Review inventory availability, fulfillment and shipping processes for Team Golf New England Patriots Putter Grip."
+Country,Bulgaria,166,85,57.05,1835.35,40.74,Medium,Investigate country-level delivery delays in Bulgaria and evaluate local logistics performance.
+Country,Jamaica,170,85,52.47,3318.22,40.44,Medium,Investigate country-level delivery delays in Jamaica and evaluate local logistics performance.
+Product,Glove It Women's Mod Oval Golf Glove,277,144,55.6,1321.23,40.3,Medium,"Review inventory availability, fulfillment and shipping processes for Glove It Women's Mod Oval Golf Glove."
+Product,Clicgear 8.0 Shoe Brush,285,153,56.04,418.26,40.19,Medium,"Review inventory availability, fulfillment and shipping processes for Clicgear 8.0 Shoe Brush."
+Product,Hirzl Men's Hybrid Golf Glove,282,152,56.09,558.8,40.18,Medium,"Review inventory availability, fulfillment and shipping processes for Hirzl Men's Hybrid Golf Glove."
+Country,Finlandia,290,139,50.18,1057.41,39.9,Low,Investigate country-level delivery delays in Finlandia and evaluate local logistics performance.
+Country,Dinamarca,285,128,46.04,2920.77,39.81,Low,Investigate country-level delivery delays in Dinamarca and evaluate local logistics performance.
+Country,Uruguay,139,78,56.52,2233.7,39.59,Low,Investigate country-level delivery delays in Uruguay and evaluate local logistics performance.
+Region,Southern Africa,1157,617,56.09,16975.36,39.52,Low,"Review transportation routes, distribution capacity and fulfillment operations in Southern Africa."
+Country,Uzbekistán,121,70,58.33,2174.12,39.48,Low,Investigate country-level delivery delays in Uzbekistán and evaluate local logistics performance.
+Product,Men's gala suit,208,113,57.07,1341.41,39.31,Low,"Review inventory availability, fulfillment and shipping processes for Men's gala suit."
+Product,Bridgestone e6 Straight Distance NFL Tennesse,257,146,59.59,683.92,39.02,Low,"Review inventory availability, fulfillment and shipping processes for Bridgestone e6 Straight Distance NFL Tennesse."
+Shipping Mode,Same Day,9737,4454,47.93,84286.52,38.76,Low,"Review Same Day shipping operations, delivery commitments and carrier performance."
+Country,Bielorrusia,210,107,52.45,1579.31,38.66,Low,Investigate country-level delivery delays in Bielorrusia and evaluate local logistics performance.
+Country,Martinica,120,63,58.88,1335.64,38.14,Low,Investigate country-level delivery delays in Martinica and evaluate local logistics performance.
+Country,Lituania,133,74,56.49,1724.77,38.11,Low,Investigate country-level delivery delays in Lituania and evaluate local logistics performance.
+Country,Kenia,238,116,50.66,1359.63,37.95,Low,Investigate country-level delivery delays in Kenia and evaluate local logistics performance.
+Country,Madagascar,149,74,53.24,1772.32,37.52,Low,Investigate country-level delivery delays in Madagascar and evaluate local logistics performance.
+Country,Senegal,263,116,47.93,1297.73,36.88,Low,Investigate country-level delivery delays in Senegal and evaluate local logistics performance.
+Country,Barbados,117,65,57.02,862.95,36.14,Low,Investigate country-level delivery delays in Barbados and evaluate local logistics performance.
+Country,Mali,103,60,58.25,920.12,35.99,Low,Investigate country-level delivery delays in Mali and evaluate local logistics performance.
+Region,Central Asia,553,306,56.46,5886.76,35.62,Low,"Review transportation routes, distribution capacity and fulfillment operations in Central Asia."
+Product,CDs of rock,271,141,53.61,248.12,34.8,Low,"Review inventory availability, fulfillment and shipping processes for CDs of rock."
+Region,Canada,959,468,51.6,11007.54,34.44,Low,"Review transportation routes, distribution capacity and fulfillment operations in Canada."
+Product,Baby sweater,207,109,55.05,381.48,34.0,Low,"Review inventory availability, fulfillment and shipping processes for Baby sweater."
+Country,Jordania,108,56,53.33,-437.48,33.14,Low,Investigate country-level delivery delays in Jordania and evaluate local logistics performance.
+Country,Libia,105,49,48.04,1745.47,31.38,Low,Investigate country-level delivery delays in Libia and evaluate local logistics performance.
+Country,Togo,122,45,37.5,8.87,25.05,Low,Investigate country-level delivery delays in Togo and evaluate local logistics performance.

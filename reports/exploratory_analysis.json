@@ -1,0 +1,27 @@
+{
+    "sales": {
+        "total_sales": 36784735.01,
+        "average_sales_per_item": 203.77,
+        "median_sales_per_item": 199.92,
+        "total_quantity_sold": 384079,
+        "average_order_value": 559.45,
+        "total_orders": 65752
+    },
+    "delivery": {
+        "total_order_items": 180519,
+        "canceled_order_items": 7754,
+        "eligible_order_items": 172765,
+        "late_order_items": 98977,
+        "late_delivery_percentage": 57.29,
+        "average_actual_shipping_days": 3.5,
+        "average_scheduled_shipping_days": 2.93
+    },
+    "profitability": {
+        "total_profit": 3966902.97,
+        "average_profit_per_item": 21.97,
+        "average_profit_per_order": 60.33,
+        "average_profit_ratio": 0.1206,
+        "negative_profit_items": 33784,
+        "negative_profit_orders": 13909
+    }
+}

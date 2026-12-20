@@ -1,0 +1,141 @@
+{
+    "project": "SupplySense",
+    "module": "Risk Recommendations Engine",
+    "total_entities_analyzed": 200,
+    "risk_classification": {
+        "High": "Risk score >= 70",
+        "Medium": "Risk score >= 40 and < 70",
+        "Low": "Risk score < 40"
+    },
+    "risk_counts": {
+        "High": 28,
+        "Medium": 149,
+        "Low": 23
+    },
+    "category_summary": {
+        "Shipping Mode": {
+            "entities_analyzed": 4,
+            "high_risk_entities": 2,
+            "highest_risk_entity": "First Class",
+            "highest_risk_score": 83.75,
+            "highest_late_delivery_rate_pct": 100.0
+        },
+        "Market": {
+            "entities_analyzed": 5,
+            "high_risk_entities": 1,
+            "highest_risk_entity": "LATAM",
+            "highest_risk_score": 71.12,
+            "highest_late_delivery_rate_pct": 56.87
+        },
+        "Region": {
+            "entities_analyzed": 23,
+            "high_risk_entities": 3,
+            "highest_risk_entity": "Western Europe",
+            "highest_risk_score": 74.03,
+            "highest_late_delivery_rate_pct": 58.53
+        },
+        "Country": {
+            "entities_analyzed": 96,
+            "high_risk_entities": 12,
+            "highest_risk_entity": "Estados Unidos",
+            "highest_risk_score": 74.58,
+            "highest_late_delivery_rate_pct": 57.63
+        },
+        "Product": {
+            "entities_analyzed": 72,
+            "high_risk_entities": 10,
+            "highest_risk_entity": "Perfect Fitness Perfect Rip Deck",
+            "highest_risk_score": 74.23,
+            "highest_late_delivery_rate_pct": 57.39
+        }
+    },
+    "monthly_delivery_trend": {
+        "status": "Stable",
+        "previous_3_month_average_pct": 57.15,
+        "recent_3_month_average_pct": 58.08,
+        "change_percentage_points": 0.93,
+        "recommendation": "Continue monitoring delivery performance and investigate persistent delays."
+    },
+    "top_10_risk_entities": [
+        {
+            "category": "Shipping Mode",
+            "entity": "First Class",
+            "risk_score": 83.75,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 100.0,
+            "recommendation": "Review First Class shipping operations, delivery commitments and carrier performance."
+        },
+        {
+            "category": "Country",
+            "entity": "Estados Unidos",
+            "risk_score": 74.58,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 57.63,
+            "recommendation": "Investigate country-level delivery delays in Estados Unidos and evaluate local logistics performance."
+        },
+        {
+            "category": "Country",
+            "entity": "Francia",
+            "risk_score": 74.51,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 58.21,
+            "recommendation": "Investigate country-level delivery delays in Francia and evaluate local logistics performance."
+        },
+        {
+            "category": "Product",
+            "entity": "Perfect Fitness Perfect Rip Deck",
+            "risk_score": 74.23,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 57.39,
+            "recommendation": "Review inventory availability, fulfillment and shipping processes for Perfect Fitness Perfect Rip Deck."
+        },
+        {
+            "category": "Shipping Mode",
+            "entity": "Second Class",
+            "risk_score": 74.15,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 79.83,
+            "recommendation": "Review Second Class shipping operations, delivery commitments and carrier performance."
+        },
+        {
+            "category": "Region",
+            "entity": "Western Europe",
+            "risk_score": 74.03,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 58.53,
+            "recommendation": "Review transportation routes, distribution capacity and fulfillment operations in Western Europe."
+        },
+        {
+            "category": "Country",
+            "entity": "Alemania",
+            "risk_score": 74.03,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 58.8,
+            "recommendation": "Investigate country-level delivery delays in Alemania and evaluate local logistics performance."
+        },
+        {
+            "category": "Country",
+            "entity": "México",
+            "risk_score": 73.66,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 57.49,
+            "recommendation": "Investigate country-level delivery delays in México and evaluate local logistics performance."
+        },
+        {
+            "category": "Region",
+            "entity": "Central America",
+            "risk_score": 73.61,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 57.11,
+            "recommendation": "Review transportation routes, distribution capacity and fulfillment operations in Central America."
+        },
+        {
+            "category": "Product",
+            "entity": "Field & Stream Sportsman 16 Gun Fire Safe",
+            "risk_score": 73.02,
+            "risk_level": "High",
+            "late_delivery_rate_pct": 57.34,
+            "recommendation": "Review inventory availability, fulfillment and shipping processes for Field & Stream Sportsman 16 Gun Fire Safe."
+        }
+    ]
+}

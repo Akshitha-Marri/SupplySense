@@ -1,0 +1,5 @@
+Shipping Mode,average_actual_days,average_scheduled_days,total_order_items,late_order_items,late_delivery_percentage
+First Class,2.0,1.0,27814,26513,95.32
+Same Day,0.48,0.0,9737,4454,45.74
+Second Class,3.99,2.0,35216,26987,76.63
+Standard Class,4.0,4.0,107752,41023,38.07

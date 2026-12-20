@@ -1,0 +1,24 @@
+{
+    "project": "SupplySense",
+    "module": "Inventory Optimization and Reorder Intelligence",
+    "historical_period": {
+        "start": "2015-01-01",
+        "end": "2017-09-30"
+    },
+    "scenario_assumptions": {
+        "supplier_lead_time_days": 7,
+        "service_level": 0.95,
+        "starting_stock_coverage_days": 8.5,
+        "target_stock_coverage_days": 30,
+        "minimum_active_months": 24
+    },
+    "product_metrics": {
+        "total_products": 100,
+        "regular_demand_products": 54,
+        "intermittent_or_limited_history_products": 46,
+        "products_requiring_reorder": 47,
+        "products_above_reorder_point": 7,
+        "total_suggested_replenishment_units": 3041
+    },
+    "important_note": "Inventory quantities are simulated using configurable assumptions. They are not actual warehouse stock records."
+}

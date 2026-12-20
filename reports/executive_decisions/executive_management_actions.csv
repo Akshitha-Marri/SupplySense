@@ -1,0 +1,5 @@
+priority,decision_area,finding,recommended_action,business_reason
+High,Market Financial Exposure,Europe has the highest estimated profit exposure.,"Investigate delivery performance, shipping operations, and order delays in this market.","Estimated profit exposure: $629,709.28"
+High,Product Category Exposure,Fishing has the highest estimated profit exposure.,Investigate delivery issues and operational bottlenecks affecting this category.,"Estimated profit exposure: $409,637.35"
+Critical,Supply Chain Risk,First Class in Shipping Mode has the highest risk score among high-risk entities.,"Review First Class shipping operations, delivery commitments and carrier performance.",Risk score: 83.75; late delivery rate: 100.00%
+Medium,Demand Planning,Cleats has the highest forecasted demand.,"Review inventory availability, replenishment planning, and warehouse capacity for this category.","Forecasted demand across available forecast periods: 13,431.95 units."

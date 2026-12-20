@@ -1,0 +1,31 @@
+month,category,forecast_units,selected_model
+2017-10-01,Cleats,2220.62,Holt-Winters
+2017-11-01,Cleats,2235.13,Holt-Winters
+2017-12-01,Cleats,2269.55,Holt-Winters
+2018-01-01,Cleats,2272.88,Holt-Winters
+2018-02-01,Cleats,2071.5,Holt-Winters
+2018-03-01,Cleats,2362.27,Holt-Winters
+2017-10-01,Women's Apparel,2011.0,Seasonal Naive
+2017-11-01,Women's Apparel,1847.0,Seasonal Naive
+2017-12-01,Women's Apparel,1859.0,Seasonal Naive
+2018-01-01,Women's Apparel,1974.0,Seasonal Naive
+2018-02-01,Women's Apparel,1956.0,Seasonal Naive
+2018-03-01,Women's Apparel,2036.0,Seasonal Naive
+2017-10-01,Indoor/Outdoor Games,1995.0,Seasonal Naive
+2017-11-01,Indoor/Outdoor Games,1759.0,Seasonal Naive
+2017-12-01,Indoor/Outdoor Games,1860.0,Seasonal Naive
+2018-01-01,Indoor/Outdoor Games,1771.0,Seasonal Naive
+2018-02-01,Indoor/Outdoor Games,1764.0,Seasonal Naive
+2018-03-01,Indoor/Outdoor Games,1720.0,Seasonal Naive
+2017-10-01,Cardio Equipment,1071.0,Seasonal Naive
+2017-11-01,Cardio Equipment,1207.0,Seasonal Naive
+2017-12-01,Cardio Equipment,1191.0,Seasonal Naive
+2018-01-01,Cardio Equipment,1251.0,Seasonal Naive
+2018-02-01,Cardio Equipment,1244.0,Seasonal Naive
+2018-03-01,Cardio Equipment,1108.0,Seasonal Naive
+2017-10-01,Shop By Sport,993.06,Holt-Winters
+2017-11-01,Shop By Sport,996.93,Holt-Winters
+2017-12-01,Shop By Sport,995.73,Holt-Winters
+2018-01-01,Shop By Sport,1010.96,Holt-Winters
+2018-02-01,Shop By Sport,857.98,Holt-Winters
+2018-03-01,Shop By Sport,1025.74,Holt-Winters

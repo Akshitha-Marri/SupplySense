@@ -1,0 +1,6 @@
+category,total_forecast_demand,average_monthly_demand,forecast_periods,forecasting_model
+Cleats,13431.95,2238.6583333333333,6,Holt-Winters
+Women's Apparel,11683.0,1947.1666666666667,6,Seasonal Naive
+Indoor/Outdoor Games,10869.0,1811.5,6,Seasonal Naive
+Cardio Equipment,7072.0,1178.6666666666667,6,Seasonal Naive
+Shop By Sport,5880.4,980.0666666666666,6,Holt-Winters

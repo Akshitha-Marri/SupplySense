@@ -1,0 +1,51 @@
+{
+    "project": "SupplySense",
+    "analysis": "Monthly Product Category Demand Forecasting",
+    "historical_start": "2015-01-01",
+    "historical_end": "2017-09-01",
+    "historical_observations": 33,
+    "validation_period_months": 6,
+    "forecast_horizon_months": 6,
+    "forecast_start": "2017-10-01",
+    "forecast_end": "2018-03-01",
+    "historical_cutoff_reason": "The dataset shows a major category-composition change after September 2017. Later months were excluded from this category forecasting exercise.",
+    "model_selection_metric": "Lowest validation RMSE",
+    "secondary_metric": "WAPE",
+    "categories": {
+        "Cleats": {
+            "historical_total_units": 73614.0,
+            "selected_model": "Holt-Winters",
+            "validation_rmse": 123.87423319498308,
+            "validation_wape_percentage": 4.426381167654716,
+            "forecast_total_units": 13431.95
+        },
+        "Women's Apparel": {
+            "historical_total_units": 62878.0,
+            "selected_model": "Seasonal Naive",
+            "validation_rmse": 99.91496384426108,
+            "validation_wape_percentage": 4.762329439043967,
+            "forecast_total_units": 11683.0
+        },
+        "Indoor/Outdoor Games": {
+            "historical_total_units": 57735.0,
+            "selected_model": "Seasonal Naive",
+            "validation_rmse": 106.04951673628692,
+            "validation_wape_percentage": 5.104340158714607,
+            "forecast_total_units": 10869.0
+        },
+        "Cardio Equipment": {
+            "historical_total_units": 37523.0,
+            "selected_model": "Seasonal Naive",
+            "validation_rmse": 62.21602151643364,
+            "validation_wape_percentage": 4.41712204007286,
+            "forecast_total_units": 7072.0
+        },
+        "Shop By Sport": {
+            "historical_total_units": 32701.0,
+            "selected_model": "Holt-Winters",
+            "validation_rmse": 70.29121218369433,
+            "validation_wape_percentage": 5.648279047156779,
+            "forecast_total_units": 5880.4
+        }
+    }
+}

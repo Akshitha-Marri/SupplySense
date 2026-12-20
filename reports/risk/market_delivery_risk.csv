@@ -1,0 +1,6 @@
+Market,total_items,distinct_orders,late_items,cancelled_items,avg_actual_shipping_days,avg_scheduled_shipping_days,associated_profit,eligible_items,late_delivery_rate_pct,late_associated_profit
+Europe,50252,18561,27743,2162,3.49,2.92,1169442.96,48090,57.69,629709.28
+USCA,25799,8579,14138,1172,3.48,2.92,564313.78,24627,57.41,300603.62
+Pacific Asia,41260,17577,22712,1675,3.5,2.93,857753.44,39585,57.38,476707.19
+LATAM,51594,17181,28044,2285,3.51,2.95,1123321.61,49309,56.87,598208.23
+Africa,11614,3854,6340,460,3.51,2.95,252071.18,11154,56.84,134823.36

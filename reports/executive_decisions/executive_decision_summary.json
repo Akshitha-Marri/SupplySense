@@ -1,0 +1,79 @@
+{
+    "project": "SupplySense",
+    "module": "Executive Decision Intelligence Engine",
+    "markets_analyzed": 5,
+    "product_categories_analyzed": 50,
+    "risk_entities_analyzed": 200,
+    "risk_classification": {
+        "High": 28,
+        "Medium": 149,
+        "Low": 23
+    },
+    "highest_exposure_market": "Europe",
+    "highest_exposure_category": "Fishing",
+    "highest_forecast_demand_category": "Cleats",
+    "management_actions_generated": 4,
+    "top_risk_entities": [
+        {
+            "category": "Shipping Mode",
+            "entity": "First Class",
+            "risk_score": 83.75,
+            "risk_level": "High"
+        },
+        {
+            "category": "Country",
+            "entity": "Estados Unidos",
+            "risk_score": 74.58,
+            "risk_level": "High"
+        },
+        {
+            "category": "Country",
+            "entity": "Francia",
+            "risk_score": 74.51,
+            "risk_level": "High"
+        },
+        {
+            "category": "Product",
+            "entity": "Perfect Fitness Perfect Rip Deck",
+            "risk_score": 74.23,
+            "risk_level": "High"
+        },
+        {
+            "category": "Shipping Mode",
+            "entity": "Second Class",
+            "risk_score": 74.15,
+            "risk_level": "High"
+        }
+    ],
+    "executive_actions": [
+        {
+            "priority": "High",
+            "decision_area": "Market Financial Exposure",
+            "finding": "Europe has the highest estimated profit exposure.",
+            "recommended_action": "Investigate delivery performance, shipping operations, and order delays in this market.",
+            "business_reason": "Estimated profit exposure: $629,709.28"
+        },
+        {
+            "priority": "High",
+            "decision_area": "Product Category Exposure",
+            "finding": "Fishing has the highest estimated profit exposure.",
+            "recommended_action": "Investigate delivery issues and operational bottlenecks affecting this category.",
+            "business_reason": "Estimated profit exposure: $409,637.35"
+        },
+        {
+            "priority": "Critical",
+            "decision_area": "Supply Chain Risk",
+            "finding": "First Class in Shipping Mode has the highest risk score among high-risk entities.",
+            "recommended_action": "Review First Class shipping operations, delivery commitments and carrier performance.",
+            "business_reason": "Risk score: 83.75; late delivery rate: 100.00%"
+        },
+        {
+            "priority": "Medium",
+            "decision_area": "Demand Planning",
+            "finding": "Cleats has the highest forecasted demand.",
+            "recommended_action": "Review inventory availability, replenishment planning, and warehouse capacity for this category.",
+            "business_reason": "Forecasted demand across available forecast periods: 13,431.95 units."
+        }
+    ],
+    "interpretation_note": "Financial exposure represents estimated profit associated with delivery-risk records, not confirmed financial losses. Management actions are analytical recommendations requiring operational validation. Priority scores are relative rankings within the available report, not industry-standard risk thresholds."
+}
