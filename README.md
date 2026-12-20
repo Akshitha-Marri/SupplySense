@@ -22,12 +22,14 @@ SupplySense focuses on the following business challenges:
 ## Key Features and Intelligence Modules
 
 ### 1. Data Engineering and Database Integration
+
 - Loaded and processed the DataCo Supply Chain dataset.
 - Performed data cleaning and validation.
 - Imported cleaned records into PostgreSQL.
 - Built a structured analytical data pipeline.
 
 ### 2. Exploratory Data Analysis
+
 - Analyzed sales and revenue performance.
 - Examined product and category performance.
 - Evaluated regional and market performance.
@@ -35,7 +37,9 @@ SupplySense focuses on the following business challenges:
 - Generated data quality and profiling reports.
 
 ### 3. SQL Business Intelligence
+
 Developed SQL analyses covering:
+
 - Sales performance.
 - Product performance.
 - Customer insights.
@@ -46,6 +50,7 @@ Developed SQL analyses covering:
 - Executive business analysis.
 
 ### 4. Demand Forecasting Intelligence
+
 - Analyzed historical monthly product demand.
 - Developed forecasting models using Python and Statsmodels.
 - Evaluated forecasting performance using RMSE and WAPE.
@@ -54,6 +59,7 @@ Developed SQL analyses covering:
 - Generated six-month category-level demand forecasts.
 
 ### 5. Inventory Optimization Intelligence
+
 - Calculated historical product demand metrics.
 - Analyzed inventory requirements.
 - Evaluated potential stock shortage exposure.
@@ -61,6 +67,7 @@ Developed SQL analyses covering:
 - Created supporting analytical visualizations.
 
 ### 6. Supply Chain Risk Intelligence
+
 - Analyzed delivery and logistics risk patterns.
 - Evaluated risk across relevant operational dimensions.
 - Developed a project-specific risk scoring methodology.
@@ -70,6 +77,7 @@ Developed SQL analyses covering:
 **Data limitation:** The available dataset does not contain supplier identifiers. Therefore, the implemented risk analysis focuses on available delivery and logistics dimensions rather than claiming actual supplier-level reliability analysis.
 
 ### 7. Financial Impact Intelligence
+
 - Calculated revenue and profitability metrics.
 - Analyzed financial exposure associated with delivery-risk records.
 - Compared financial performance across markets and products.
@@ -79,7 +87,9 @@ Developed SQL analyses covering:
 Financial exposure represents associated historical financial values, not proven losses or guaranteed savings.
 
 ### 8. Executive Decision Intelligence Engine
+
 Developed an analytical engine to prioritize business decisions using:
+
 - Market-level financial priorities.
 - Product category priorities.
 - Delivery risk priorities.
@@ -89,7 +99,9 @@ Developed an analytical engine to prioritize business decisions using:
 The engine combines analytical outputs to help management identify areas that may require attention.
 
 ### 9. Interactive Streamlit Dashboard
+
 Developed a dashboard with:
+
 - Executive overview.
 - Business performance KPIs.
 - Risk analysis.
@@ -97,6 +109,24 @@ Developed a dashboard with:
 - Interactive filters.
 - Charts and analytical tables.
 - Management insights.
+
+## Dashboard Screenshots
+
+### Executive Overview
+
+![SupplySense Overview - Executive KPIs and Demand Forecast](screenshots/overview_1.jpeg)
+
+![SupplySense Overview - Inventory, Category and Financial Insights](screenshots/overview_2.jpeg)
+
+### Inventory Analysis
+
+![SupplySense Inventory Dashboard 1](screenshots/Inventory_1.jpeg)
+
+![SupplySense Inventory Dashboard 2](screenshots/Inventory_2.jpeg)
+
+### Risk Analysis
+
+![SupplySense Risk Analysis Dashboard](screenshots/Risk%20Analysis.jpeg)
 
 ## Technology Stack
 
@@ -121,6 +151,7 @@ Developed a dashboard with:
 The project uses historical supply chain data containing order, product, sales, delivery, market, and profitability information.
 
 Dataset processing results:
+
 - Original dataset records: 180,519.
 - Cleaned PostgreSQL table records: 180,519.
 - Analytical forecasting dataset records: 171,962.
@@ -142,6 +173,7 @@ The analytical dataset may contain fewer records than the original dataset becau
 | Delivery-risk record percentage | 54.83% |
 
 Additional findings:
+
 - Europe recorded the highest revenue among the analyzed markets.
 - First Class had a high project-specific delivery risk score.
 - Cleats had the highest six-month category demand forecast.
@@ -204,6 +236,13 @@ SupplySense/
 │   │   └── charts/
 │   └── executive_decisions/
 │
+├── screenshots/
+│   ├── overview_1.jpeg
+│   ├── overview_2.jpeg
+│   ├── Inventory_1.jpeg
+│   ├── Inventory_2.jpeg
+│   └── Risk Analysis.jpeg
+│
 ├── sql/
 │   ├── 01_sales_analysis.sql
 │   ├── 02_product_performance.sql
@@ -230,6 +269,7 @@ SupplySense/
 │
 ├── app.py
 ├── README.md
+├── requirements.txt
 └── .gitignore
 ```
 
@@ -245,7 +285,7 @@ SupplySense/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Akshitha-Marri/SupplySense
 cd SupplySense
 ```
 
@@ -264,7 +304,7 @@ Activate it on Windows PowerShell:
 ### 3. Install dependencies
 
 ```bash
-pip install pandas numpy scikit-learn statsmodels scipy streamlit sqlalchemy psycopg2-binary python-dotenv matplotlib plotly
+pip install -r requirements.txt
 ```
 
 ### 4. Configure PostgreSQL
@@ -310,6 +350,15 @@ http://localhost:8501
 - Add additional forecasting models and evaluation methods.
 - Integrate Power BI reporting.
 - Improve dashboard automation and deployment.
+
+## Project Highlights
+
+- End-to-end supply chain analytics pipeline.
+- PostgreSQL-based business intelligence.
+- Statistical demand forecasting with model evaluation.
+- Inventory optimization and risk prioritization.
+- Financial impact and executive decision intelligence.
+- Interactive Streamlit dashboard.
 
 ## Author
 
